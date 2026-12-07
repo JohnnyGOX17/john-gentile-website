@@ -21,4 +21,5 @@ comments: true
 * [Out of this World Design- EDN Articles](https://www.edn.com/category/blog/out-of-this-world-design/)
 * [NASA SSRI Knowledge Base- Resources for SmallSat Success](https://s3vi.ndc.nasa.gov/ssri-kb/)
 * [satsearch- Space Parts Search](https://satsearch.co/)
+* [Resilios- Space Products & Suppliers Directory (outgassing/ESCC data)](https://resilios.com/)
 
